@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.18">
+  <attributes>
+    <attribute name="name" value="04_Aylana_uzunligi"/>
+    <attribute name="authors" value=""/>
+    <attribute name="about" value=""/>
+    <attribute name="saved" value="2026-12-10 00:00:00"/>
+  </attributes>
+  <function name="Main" type="None" variable="">
+    <parameters/>
+    <body>
+      <declare name="d" type="Real" array="False" size=""/><declare name="L" type="Real" array="False" size=""/><input variable="d"/><assign variable="L" expression="3.14 * d"/><output expression="L" newline="True"/>
+    </body>
+  </function>
+</flowgorithm>

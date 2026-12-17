@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="massala-7"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 05:05:29 "/>
+        <attribute name="created" value="dXNlcjtXSU4tR0RRQ0E4NDhRTkY7MjAyNi0xMi0xNzsiMDU6MDE6NDkgIjsyNjcw"/>
+        <attribute name="edited" value="dXNlcjtXSU4tR0RRQ0E4NDhRTkY7MjAyNi0xMi0xNzsiMDU6MDU6MjkgIjsxOzI3ODA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="A, B" type="Integer" array="False" size=""/>
+            <input variable="A"/>
+            <input variable="A"/>
+            <if expression="A&gt;B">
+                <then>
+                    <output expression="&quot;FALE B&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;TRUE A&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

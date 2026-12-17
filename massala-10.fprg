@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.18">
+  <attributes>
+    <attribute name="name" value="10_Yigindi_kopaytma_kvadrat"/>
+    <attribute name="authors" value=""/>
+    <attribute name="about" value=""/>
+    <attribute name="saved" value="2026-12-10 00:00:00"/>
+  </attributes>
+  <function name="Main" type="None" variable="">
+    <parameters/>
+    <body>
+      <declare name="a" type="Real" array="False" size=""/><declare name="b" type="Real" array="False" size=""/><declare name="yigindi" type="Real" array="False" size=""/><declare name="kopaytma" type="Real" array="False" size=""/><declare name="a2" type="Real" array="False" size=""/><declare name="b2" type="Real" array="False" size=""/><input variable="a"/><input variable="b"/><assign variable="yigindi" expression="a + b"/><assign variable="kopaytma" expression="a * b"/><assign variable="a2" expression="a * a"/><assign variable="b2" expression="b * b"/><output expression="yigindi" newline="True"/><output expression="kopaytma" newline="True"/><output expression="a2" newline="True"/><output expression="b2" newline="True"/>
+    </body>
+  </function>
+</flowgorithm>
